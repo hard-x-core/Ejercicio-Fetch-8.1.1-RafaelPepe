@@ -1,0 +1,12 @@
+{
+  "id": 1345,
+  "course": "Testing",
+  "teacherName": "Reficul",
+  "students": [
+    { "name": "Ricky", "lastname": "Ramírez", "age": 23 },
+    { "name": "Ted", "lastname": "Bundy", "age": 30 },
+    { "name": "John Wayne", "lastname": "Gacy", "age": 20 },
+    { "name": "Jeffrey", "lastname": "Dahmer", "age": 26 },
+    { "name": "Ed", "lastname": "Gein", "age": 29 }
+  ]
+}
